@@ -1,0 +1,11 @@
+{
+  "name": "the-book-of-secret-knowledge",
+  "install": ".cursor/scripts/install.sh",
+  "terminals": [
+    {
+      "name": "readme-preview",
+      "command": ".cursor/scripts/serve-preview.sh"
+    }
+  ],
+  "ports": [8000]
+}

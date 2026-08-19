@@ -1,0 +1,8 @@
+{
+  "name": "tbosk-dev-tools",
+  "private": true,
+  "description": "Local tooling for the-book-of-secret-knowledge Cloud Agent environment",
+  "dependencies": {
+    "markdownlint-cli": "0.45.0"
+  }
+}
